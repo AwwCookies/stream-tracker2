@@ -1,0 +1,10 @@
+# Local Development Variables
+# This file is read by Wrangler for local development
+# Copy this to .dev.vars and fill in your values
+
+TWITCH_CLIENT_ID=your_twitch_client_id
+TWITCH_CLIENT_SECRET=your_twitch_client_secret
+YOUTUBE_CLIENT_ID=your_youtube_client_id
+YOUTUBE_CLIENT_SECRET=your_youtube_client_secret
+SESSION_SECRET=your_random_session_secret_at_least_32_chars
+SITE_URL=http://localhost:8788
